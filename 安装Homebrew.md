@@ -58,7 +58,7 @@ source ~/.bash_profile
 ```
 #### 2、zsh用户
 ```
-echo 'export HOMEBREW_BOTTLE_DOMAIN=https://mirrors.aliyun.com/homebrew/homebrew-bottles/' >> ~/. zshrc
+echo 'export HOMEBREW_BOTTLE_DOMAIN=https://mirrors.aliyun.com/homebrew/homebrew-bottles/' >> ~/.zshrc
 source ~/.zshrc
 ```
 
