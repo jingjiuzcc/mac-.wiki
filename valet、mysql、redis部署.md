@@ -30,6 +30,7 @@ valet unlink hello
 
 1. 进入官网进入 MySQL Community (GPL) Downloads »
 2. 选择MySQL Community Server进行下载
+3. 安装后mysql的路径为/usr/local/mysql/bin/mysql，添加进全局变量即可全局使用。
 ## 安装navicat
 满14天后删除以下文件夹即可
 ```
