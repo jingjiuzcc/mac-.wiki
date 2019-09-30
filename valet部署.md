@@ -13,3 +13,15 @@ source /etc/profile
 source /etc/profile
 ```
 
+# 二、使用
+生成.test域名
+```
+cd hello/
+valet link hello
+```
+查看与删除域名
+```
+valet links
+
+valet unlink hello
+```
