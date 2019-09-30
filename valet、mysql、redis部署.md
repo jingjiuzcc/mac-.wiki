@@ -35,4 +35,16 @@ valet unlink hello
 ```
 /Users/ivory/Library/Application Support/PremiumSoft CyberTech
 ```
-
+# redis部署
++ 安装
+```
+brew install redis
+```
++ 启动
+```
+brew servises start redis
+```
++ 进入客户端
+```
+redis-cli
+```
