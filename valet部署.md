@@ -25,3 +25,14 @@ valet links
 
 valet unlink hello
 ```
+
+# 安装mysql
+
+1. 进入官网进入 MySQL Community (GPL) Downloads »
+2. 选择MySQL Community Server进行下载
+## 安装navicat
+满14天后删除以下文件夹即可
+```
+/Users/ivory/Library/Application Support/PremiumSoft CyberTech
+```
+
